@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sewabot – ML Based Scavenging Prevention Robot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Sewabot</h1>
+    <p>ML‑Based Scavenging Prevention Robot</p>
+  </header>
+
+  <section>
+    <h2>About the Project</h2>
+    <p>
+      Sewabot is a college project that uses Machine Learning and robotics
+      to eliminate manual scavenging by enabling safe and intelligent
+      sewer and septic tank cleaning.
+    </p>
+  </section>
+
+  <section>
+    <h2>ML Sludge Classification Demo</h2>
+    <p>Select sludge type image (simulated ML prediction):</p>
+    <select id="sludge" onchange="predict()">
+      <option value="">-- Select --</option>
+      <option value="Liquid Sludge">Liquid Sludge</option>
+      <option value="Semi‑Solid Sludge">Semi‑Solid Sludge</option>
+      <option value="Hardened Sludge">Hardened Sludge</option>
+    </select>
+    <p id="output"></p>
+  </section>
+
+  <section>
+    <h2>How It Works</h2>
+    <ol>
+      <li>Robot is deployed into manhole or septic tank</li>
+      <li>Sensors and camera collect data</li>
+      <li>ML model analyzes sludge type and gas levels</li>
+      <li>Robot cleans autonomously</li>
+      <li>Human supervises remotely</li>
+    </ol>
+  </section>
+
+  <footer>
+    <p>College Project – Sewabot</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
